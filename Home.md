@@ -6,7 +6,6 @@ common [design patterns](https://en.wikipedia.org/wiki/Design_Patterns) and with
 use [TypeScript](https://www.typescriptlang.org/) as a programming language.
 
 **I haven't used any kind of AI tools like ChatGPT, CoPIlot, or any other "crutches" for the mind.**
- 
 
 ## Included Patterns
 
@@ -23,3 +22,7 @@ use [TypeScript](https://www.typescriptlang.org/) as a programming language.
 |                                         |                                     | Strategy                                                          |
 |                                         |                                     | Template                                                          |
 |                                         |                                     | Visitor                                                           |
+
+
+
+Author: [D. Hristov](https://dhristov.eu/)
