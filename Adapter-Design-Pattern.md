@@ -1,5 +1,3 @@
-## Adapter Design Pattern
-
 An Adapter is a structural design pattern that allows objects with
 incompatible interfaces to collaborate with each other. This design pattern uses inheritance and composition. Usually,
 the adapter inherits the client code and uses composition to the third-party library. An UML diagram can be
