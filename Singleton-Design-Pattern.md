@@ -16,15 +16,14 @@ etc...
 export default class Singleton {
   private static instance: Singleton;
 
-  private constructor() {
-  }
+  private constructor() {}
 
   public static getInstance(): Singleton {
     if (!Singleton.instance) {
-      this.instance = new Singleton();
+      Singleton.instance = new Singleton();
     }
 
-    return this.instance;
+    return Singleton.instance;
   }
 
   // Rest of the logic starts from here....
