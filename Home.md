@@ -9,5 +9,4 @@ use [TypeScript](https://www.typescriptlang.org/) as a programming language.
 
 **I haven't used any kind of AI tools like ChatGPT, CoPIlot, or any other "crutches" for the mind.**
 
-
 Author: [D. Hristov](https://dhristov.eu/)

@@ -1,1 +1,0 @@
-Author: [D. Hristov](https://dhristov.eu/)
